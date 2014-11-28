@@ -28,9 +28,12 @@ Searching is made by typing desired input to be found inside database/index. By 
 
 # Examples
 
-### Find all operation on `Program` entity that were made by user `anon`
+
+**Find all operation on `Program` entity that were made by user `anon`**
 * `u:anon c:program`
-### Find all `Configuration`s that were `created` by user `anon`
+
+**Find all `Configuration`s that were `created` by user `anon`**
 * `u:anon c:configuration o:insert`
-### Find all `Revision`s that were `deleted` by user `anon` and message contained substring `7065b`
+
+**Find all `Revision`s that were `deleted` by user `anon` and message contained substring `7065b`**
 * `u:anon c:revision o:delete 7065b`
