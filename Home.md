@@ -30,4 +30,6 @@ Alternatively, you can try the following:
 4. Open web browser at <http://localhost:8080/> to check if it's running
 
 5. Copy the built `mathmlcaneval-frontend-*.war` file from `mathmlcaneval-frontend/target/` directory to Tomcat's `./webapps/` directory (and the `war` archive will be automatically unpacked and the application deployed)
-6. Open web browser at <http://localhost:8080/mathmlcaneval-frontend-*> (filename of the `war` or path specified in `pom.xml`?)
+6. Open web browser at [http://localhost:8080/application-name](http://localhost:8080/mathmlcaneval-frontend-1.0-SNAPSHOT) (where `application-name` is the filename of the `war` or context path specified in `pom.xml`?)
+
+> NB: it's also worth to configure user credentials in Tomcat's `./conf/tomcat-users.xml`
